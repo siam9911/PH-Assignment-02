@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nav: #1a0a2e;
+}
