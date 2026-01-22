@@ -2,4 +2,10 @@
 
 @theme {
   --color-nav: #1a0a2e;
+  --color-bg: #230e3d;
+  --color-card: #230e3d;
+}
+
+.paragraph {
+  @apply text-xs text-gray-400;
 }
